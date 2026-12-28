@@ -1,1 +1,5 @@
-println "Bonjour, tout le Monde!";
+def Sum (a, b) do
+    return a + b;
+end
+@
+println Sum(4, 2); 
