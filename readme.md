@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/autom.png" alt="logo" width="80">
+</p>
+
 # Autom
 > [!NOTE]
 > `[en]` Autom is a work in progress. This readme will be the main source of information and will be updated whenever the language reach a new state.
