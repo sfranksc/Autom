@@ -18,6 +18,13 @@ gotta start somewhere! :)
 
 `[fr]` Autom est un langage de programmation écrit en Python. Son objectif est de permettre l'utilisation des fonctionalites de powershell mais avec une syntaxe beaucoup plus simple. C'est aussi la premiere fois que je créer un langage de programmation. Pour le moment c'est très basique et surement *pas ouf!* Mais j'espère pouvoir apprendre de ce projet pour faire mieux la prochaine fois. :)
 
+## Examples
+### Hello, World!
+<img src="images/autom_cropped.png" alt="Simple hello world script in Autom" width="600">
+
+### Sum
+<img src="images/autom_cropped_2.png" alt="Sum function in Autom" width="600">
+
 ## Sources
 - [GeeksForGeeks python tutorial](https://www.geeksforgeeks.org/python/python-programming-language-tutorial/)
 - [W3Schools python tutorial](https://www.w3schools.com/python/default.asp)
