@@ -15,6 +15,8 @@ gotta start somewhere! :)
 - [W3Schools python tutorial](https://www.w3schools.com/python/default.asp)
 -[Python documentation on the re module](https://docs.python.org/3/library/re.html)
 - [How do compilers work?](https://youtu.be/awsH0iq0O1A?si=hLLZoHU1uyVlvCzR) - this is a great video that goes into details (11 hours long) which I did not finish watching but introduced to the different step of making a programming language
+- [RegexBuddy](https://www.regular-expressions.info/) - This is a great website for regex!!
+- [RexEgg](https://www.rexegg.com/regex-quickstart.php) - Another great regex website.
 
 ## Ai usage
 `[en]` I use AI to get answers on python's syntax. Autom was designed by myself and I am also the one writing the code.
