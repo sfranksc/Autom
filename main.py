@@ -1,16 +1,10 @@
 # convertor.py / sfranks / 28 décembre 2026
 import sys
 import argparse
+from tokenizer import tokenize
+from helper import *
 
-def error(msg):
-    print(f"\033[41;97m ERROR \033[0m {msg}")
-
-def warning(msg):
-    print(f"\033[43;30m WARNING \033[0m {msg}")
-
-def info(msg):
-    print(f"\033[44;97m INFO \033[0m {msg}")
-
+# argument parser
 def build_parser():
     parser = argparse.ArgumentParser(description="Autom to Powershell")
     parser.add_argument("path", type=str, help="Path to the Autom file")
@@ -19,15 +13,23 @@ def build_parser():
 
 def check_flags(args):
     if args.skip_warnings:
-        warning("Compiler warnings are turned off.")
+        warning("Warnings are turned off.")
     else:
-        info("Compiler warnings are turned on.")
+        info("Warnings are turned on.")
 
 def main(argv = None):
     args = build_parser().parse_args(argv)
     check_flags(args)
-
     print("Path: ", args.path)
+    print("")
+
+    with open(args.path, "r") as file:
+        code = file.read()
+        info("File content: ")
+        print(code)
+        tokens = tokenize(code)
+    info("Tokens:")
+    print(tokens)
     return 0
 
 if __name__ == "__main__":
