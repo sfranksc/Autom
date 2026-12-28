@@ -13,6 +13,7 @@ gotta start somewhere! :)
 ## Sources
 - [GeeksForGeeks python tutorial](https://www.geeksforgeeks.org/python/python-programming-language-tutorial/)
 - [W3Schools python tutorial](https://www.w3schools.com/python/default.asp)
+-[Python documentation on the re module](https://docs.python.org/3/library/re.html)
 - [How do compilers work?](https://youtu.be/awsH0iq0O1A?si=hLLZoHU1uyVlvCzR) - this is a great video that goes into details (11 hours long) which I did not finish watching but introduced to the different step of making a programming language
 
 ## Ai usage
